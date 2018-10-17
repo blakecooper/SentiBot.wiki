@@ -8,3 +8,5 @@ Trying to implement this final idea, I think, would make an excellent project.
 I have also emailed the authors of the paper to ask their input. If I don't hear back by Friday, perhaps I will go forward with the embedding expansion. In the meantime, I'll do some research.
 
 **10/16 (3 hours):** Identified, skimmed and annotated five articles to begin building a bibliography and reading list for this weekend/next week.
+
+**10/17 (2 hours):** Identified and annotated five more articles.
