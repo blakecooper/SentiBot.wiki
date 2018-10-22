@@ -1,0 +1,2 @@
+**10/22 (.5 hours):** The goal for this week is to do a thorough literature review and finalize the _Previous Work_ section, while also identifying both the vector embedding methods to test, and corpora/lexica on which to test them. 
+<p>I'll be reading and annotating papers each day on my commute, and I've blocked off several larger blocks of time during the week as well. I'll be at a conference in Denver next week (10/29-11/2), so for this week and the next I'll likely only be able to commit the minimum 5 hours per week to this project.
