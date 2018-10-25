@@ -11,3 +11,5 @@ I'll be reading and annotating papers each day on my commute, and I've blocked o
 1. There are a selection of appropriate outputs, based on the sentiment of the input
 1. A logic adapter (a la [the Chatterbot model](https://chatterbot.readthedocs.io/en/stable/_images/chatterbot-process-flow.svg)) with word embeddings can help the chatbot determine the "empathetic" response by decoding the sentiment of the input.
 1. Experiments can then be conducted on the logic adapter to increase the statistical probability of an emotionally correct response.
+
+I know there's a corpus of Twitter exchanges that are coded for sentiment, perhaps those could be the exchanges the rules are built from?
