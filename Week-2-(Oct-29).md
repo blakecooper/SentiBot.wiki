@@ -13,3 +13,5 @@ I'll be reading and annotating papers each day on my commute, and I've blocked o
 1. Experiments can then be conducted on the logic adapter to increase the statistical probability of an emotionally correct response.
 
 I know there's a corpus of Twitter exchanges that are coded for sentiment, perhaps those could be the exchanges the rules are built from?
+
+**10/26 (.5 hours):** I looked over the DepecheMood++ corpus and began pondering how to use it in the bot's logic adapter. 
