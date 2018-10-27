@@ -15,3 +15,9 @@ I'll be reading and annotating papers each day on my commute, and I've blocked o
 I know there's a corpus of Twitter exchanges that are coded for sentiment, perhaps those could be the exchanges the rules are built from?
 
 **10/26 (.5 hours):** I looked over the DepecheMood++ corpus and began pondering how to use it in the bot's logic adapter. 
+
+**10/27 (2.5 hours):** Prof. Park suggested I explore WordNet as a solution for expanding the sentiment lexica to OOV items. I read about WordNet and SentiWordNet today, and I also reread the "Experiments" section of the DepecheMood++ paper. Their naive regression task seems like a suitable way to score for a baseline:
+
+> "we simply compute a value, for any affective dimension, by averaging the corresponding affective scores."
+
+Next week my task will be to set up the chatbot, train it, establish baseline scores, and develop a methodology for improving the correlation (possibly using word embeddings).
