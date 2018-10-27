@@ -1,6 +1,6 @@
-**10/22 (.5 hours):** The goal for this week is to do a thorough literature review and finalize the _Previous Work_ section, while also identifying both the vector embedding methods to test, and corpora/lexica on which to test them. 
+**10/22 (.5 hours):** The goal for this week is review the literature and develop my proposed methodology. 
 
-I'll be reading and annotating papers each day on my commute, and I've blocked off several larger blocks of time during the week as well. I'll be at a conference in Denver next week (10/29-11/2), so for this week and the next I'll likely only be able to commit the minimum 5 hours per week to this project.</p>
+I'll be reading and annotating papers each day on my commute, and I've blocked off a chunk of time on Saturday for this work. I'll be at a conference in Denver next week (10/29-11/2), so for this week and the next I'll likely only be able to commit the minimum 5 hours per week to this project.</p>
 
 **10/23 (.5 hours):** Reformulated my project title, abstract and methodology based on a conversation with Prof. Park. I'll now be developing a chatbot with the capability to detect emotion in an interlocutor and respond accordingly.
 
@@ -20,4 +20,4 @@ I know there's a corpus of Twitter exchanges that are coded for sentiment, perha
 
 > "we simply compute a value, for any affective dimension, by averaging the corresponding affective scores."
 
-Next week my task will be to set up the chatbot, train it, establish baseline scores, and develop a methodology for improving the correlation (possibly using word embeddings).
+Next week my task will be to set up the chatbot, train it, establish baseline scores, and develop a methodology for improving the correlation (possibly using word embeddings). This seems both simpler and more adaptable an approach than what I described above.
