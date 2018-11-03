@@ -1,4 +1,4 @@
-**11/3 (6 hrs.):** Read the [ChatterBot docs](https://chatterbot.readthedocs.io/en/stable/index.html) and built a basic bot, set it up to train using the included English corpus, then respond line-by-line to the [Sentiment140 corpus of tweets](http://help.sentiment140.com/for-students). 
+**11/3 (6 hours):** Read the [ChatterBot docs](https://chatterbot.readthedocs.io/en/stable/index.html) and built a basic bot, set it up to train using the included English corpus, then respond line-by-line to the [Sentiment140 corpus of tweets](http://help.sentiment140.com/for-students). 
 
 While Sentiment140 was initially coded for sentiment, I stripped that information and am using it here only to generate baseline turns in a conversation that I can score using the DepecheMood++ ratings. 
 
