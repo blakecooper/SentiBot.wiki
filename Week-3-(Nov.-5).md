@@ -1,0 +1,5 @@
+**11/3 (6 hrs.):** Read the [ChatterBot docs](https://chatterbot.readthedocs.io/en/stable/index.html) and built a basic bot, set it up to train using the included English corpus, then respond line-by-line to the [Sentiment140 corpus of tweets](http://help.sentiment140.com/for-students). 
+
+While Sentiment140 was initially coded for sentiment, I stripped that information and am using it here only to generate baseline turns in a conversation that I can score using the DepecheMood++ ratings. 
+
+The conversation is running now--it will take awhile, since there are 1.6 million tweets in the Sentiment140 corpus--so my next task will be writing a script that goes through the output, scores each line for sentiment, then calculates the sentiment match in a given turn. This average "sentiment distance" per turn in conversation will be the baseline I will attempt to improve on using word/character embeddings etc.
